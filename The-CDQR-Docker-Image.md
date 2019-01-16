@@ -23,7 +23,7 @@ docker run \
   -v <path to data>/LR.zip:/data/LR.zip \
   -v <path to output directory>:/data/output/ \
   aorlikoski/cdqr -z /data/LR.zip /data/output/ --es_kb <index name> \
-  --es_ts LR_test \
+  --es_kb LR_test \
 ```
 
 ### Process Disk Image; Output to Remote ElasticSearch DB  
@@ -33,5 +33,5 @@ docker run \
   -v <path to data>/collected_image.dd:/data/collected_image.dd \
   -v <path to output directory>:/data/output/ \
   aorlikoski/cdqr /data/collected_image.dd /data/output/ --es_kb <index name> \
-  --es_ts collected_image --es_kb_server <remote server>\
+  --es_kb collected_image --es_kb_server <remote server>\
 ```
