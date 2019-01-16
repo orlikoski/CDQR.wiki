@@ -12,8 +12,8 @@ docker run \
   -v <path to data>:/data/ \
   -v <path to timesketch.conf>:/etc/timesketch.conf \
   -v <path to output directory>:/data/output/ \
-  aorlikoski/cdqr -z /data/ /data/output/ \
-  --es_ts LR_test \
+  aorlikoski/cdqr /data/ /data/output/ \
+  --es_ts Archive_test \
 ```
 
 ### Process a Zip file of Artifacts; Output to Local ElasticSearch DB (not TimeSketch)  
